@@ -60,8 +60,8 @@ The system operates in a continuous, low-latency loop, monitoring the game state
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/yourusername/ai-lol-commentator.git](https://github.com/yourusername/ai-lol-commentator.git)
-    cd ai-lol-commentator
+    git clone https://github.com/rihemar/Seneca_Hacks_Hackathon_2025
+    cd Seneca_Hackathon
     ```
 2.  **Install dependencies:**
     ```bash
@@ -71,11 +71,6 @@ The system operates in a continuous, low-latency loop, monitoring the game state
     This will prompt you for your API keys and automatically create your `.env` file for you.
     ```bash
     python ui.py
-    ```
-4.  **Run the main application:**
-    With the LoL client open in spectator mode, run the main script to start the commentator.
-    ```bash
-    python main.py
     ```
 
 ---
@@ -91,10 +86,3 @@ The system operates in a continuous, low-latency loop, monitoring the game state
 ### License
 
 This project is licensed under the MIT License.
-
-### Steps
-
-1. **Clone the repository**  
-   ```bash
-   git clone https://github.com/yourusername/ai-lol-commentator.git
-   cd ai-lol-commentator
